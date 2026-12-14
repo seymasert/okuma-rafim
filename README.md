@@ -4,7 +4,7 @@ Okuduğun, okumakta olduğun ve okuyacağın kitapları tek bir rafta toplayan, 
 
 > Web Geliştirme; JavaScript Eğitimi — Proje Ödevi
 
-🔗 **Canlı Demo:** https://NETLIFY-ADRESINIZ.netlify.app
+🔗 **Canlı Demo:** https://okuma-rafim.netlify.app
 
 | Ana Sayfa | Kitap Düzenleme (Güncelleme) |
 |---|---|
